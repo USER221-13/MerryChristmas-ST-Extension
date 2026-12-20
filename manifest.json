@@ -1,0 +1,12 @@
+{
+  "display_name": "Merry Christmas Tree",
+  "loading_order": 10,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "USER221-13",
+  "version": "1.0.0",
+  "homePage": "https://github.com/USER221-13/MerryChristmas-ST-Extension",
+  "auto_update": true
+}
